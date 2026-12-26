@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<style>
+.flow{stroke-dasharray:7 7;animation:flow 1s linear infinite}
+@keyframes flow{from{stroke-dashoffset:14}to{stroke-dashoffset:0}}
+.pop{animation-duration:14s;animation-delay:-8s;animation-iteration-count:infinite}
+.p0{animation-name:p0}@keyframes p0{0%,2%{opacity:0}4%,95%{opacity:1}98%,100%{opacity:0}}
+.p1{animation-name:p1}@keyframes p1{0%,3.5%{opacity:0}5.5%,95%{opacity:1}98%,100%{opacity:0}}
+.p2{animation-name:p2}@keyframes p2{0%,5%{opacity:0}7%,95%{opacity:1}98%,100%{opacity:0}}
+.p3{animation-name:p3}@keyframes p3{0%,6.5%{opacity:0}8.5%,95%{opacity:1}98%,100%{opacity:0}}
+.p4{animation-name:p4}@keyframes p4{0%,8%{opacity:0}10%,95%{opacity:1}98%,100%{opacity:0}}
+.p5{animation-name:p5}@keyframes p5{0%,9.5%{opacity:0}11.5%,95%{opacity:1}98%,100%{opacity:0}}
+.p6{animation-name:p6}@keyframes p6{0%,11%{opacity:0}13%,95%{opacity:1}98%,100%{opacity:0}}
+.p7{animation-name:p7}@keyframes p7{0%,12.5%{opacity:0}14.5%,95%{opacity:1}98%,100%{opacity:0}}
+.p8{animation-name:p8}@keyframes p8{0%,14%{opacity:0}16%,95%{opacity:1}98%,100%{opacity:0}}
+.p9{animation-name:p9}@keyframes p9{0%,15.5%{opacity:0}17.5%,95%{opacity:1}98%,100%{opacity:0}}
+.p10{animation-name:p10}@keyframes p10{0%,17%{opacity:0}19%,95%{opacity:1}98%,100%{opacity:0}}
+.p11{animation-name:p11}@keyframes p11{0%,18.5%{opacity:0}20.5%,95%{opacity:1}98%,100%{opacity:0}}
+.p12{animation-name:p12}@keyframes p12{0%,20%{opacity:0}22%,95%{opacity:1}98%,100%{opacity:0}}
+.p13{animation-name:p13}@keyframes p13{0%,21.5%{opacity:0}23.5%,95%{opacity:1}98%,100%{opacity:0}}
+.p14{animation-name:p14}@keyframes p14{0%,23%{opacity:0}25%,95%{opacity:1}98%,100%{opacity:0}}
+.p15{animation-name:p15}@keyframes p15{0%,24.5%{opacity:0}26.5%,95%{opacity:1}98%,100%{opacity:0}}
+.p16{animation-name:p16}@keyframes p16{0%,26%{opacity:0}28%,95%{opacity:1}98%,100%{opacity:0}}
+.p17{animation-name:p17}@keyframes p17{0%,27.5%{opacity:0}29.5%,95%{opacity:1}98%,100%{opacity:0}}
+.p18{animation-name:p18}@keyframes p18{0%,29%{opacity:0}31%,95%{opacity:1}98%,100%{opacity:0}}
+.p19{animation-name:p19}@keyframes p19{0%,30.5%{opacity:0}32.5%,95%{opacity:1}98%,100%{opacity:0}}
+.p20{animation-name:p20}@keyframes p20{0%,32%{opacity:0}34%,95%{opacity:1}98%,100%{opacity:0}}
+.p21{animation-name:p21}@keyframes p21{0%,33.5%{opacity:0}35.5%,95%{opacity:1}98%,100%{opacity:0}}
+.p22{animation-name:p22}@keyframes p22{0%,35%{opacity:0}37%,95%{opacity:1}98%,100%{opacity:0}}
+.p23{animation-name:p23}@keyframes p23{0%,36.5%{opacity:0}38.5%,95%{opacity:1}98%,100%{opacity:0}}
+.p24{animation-name:p24}@keyframes p24{0%,38%{opacity:0}40%,95%{opacity:1}98%,100%{opacity:0}}
+.p25{animation-name:p25}@keyframes p25{0%,39.5%{opacity:0}41.5%,95%{opacity:1}98%,100%{opacity:0}}
+.p26{animation-name:p26}@keyframes p26{0%,41%{opacity:0}43%,95%{opacity:1}98%,100%{opacity:0}}
+.p27{animation-name:p27}@keyframes p27{0%,42.5%{opacity:0}44.5%,95%{opacity:1}98%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><marker id="head" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4a6175"/></marker></defs>
+<title>The same twin gets a verdict on a new test and none on a repeated test</title>
+<desc>Result of the built-in demo. All five checks pass for the new test. The repeated test fails the check for novelty.</desc>
+<rect x="1" y="1" width="898" height="558" rx="16" fill="#f6f9fc" stroke="#c3d0dc"/>
+<text x="34" y="48" font-size="30" fill="#162c45" text-anchor="start" font-weight="700" >A good fit is not enough for a verdict</text>
+<text x="34" y="80" font-size="19" fill="#4a6175" text-anchor="start" font-weight="400" >Built-in demo. Same simulated cell, same twins, two different tests.</text>
+<rect x="34" y="100" width="832" height="432" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.5" />
+<text x="560" y="136" font-size="21" fill="#162c45" text-anchor="middle" font-weight="700" >New test</text>
+<text x="764" y="136" font-size="21" fill="#162c45" text-anchor="middle" font-weight="700" >Repeated test</text>
+<path d="M54 148H846" fill="none" stroke="#dfe7ee" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="54" y="178" font-size="19" fill="#162c45" text-anchor="start" font-weight="400" >Several rival twins fit the data</text>
+<g class="pop p0"><circle cx="560" cy="172" r="14" fill="#00796e"/>
+<path d="M554 172l4 5l8 -10" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g class="pop p2"><circle cx="764" cy="172" r="14" fill="#00796e"/>
+<path d="M758 172l4 5l8 -10" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<path d="M54 194H846" fill="none" stroke="#dfe7ee" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="54" y="224" font-size="19" fill="#162c45" text-anchor="start" font-weight="400" >Surface error is within the limit</text>
+<g class="pop p4"><circle cx="560" cy="218" r="14" fill="#00796e"/>
+<path d="M554 218l4 5l8 -10" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g class="pop p6"><circle cx="764" cy="218" r="14" fill="#00796e"/>
+<path d="M758 218l4 5l8 -10" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<path d="M54 240H846" fill="none" stroke="#dfe7ee" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="54" y="270" font-size="19" fill="#162c45" text-anchor="start" font-weight="400" >The test is new, not a repeat</text>
+<g class="pop p8"><circle cx="560" cy="264" r="14" fill="#00796e"/>
+<path d="M554 264l4 5l8 -10" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g class="pop p10"><circle cx="764" cy="264" r="14" fill="#bc480d"/>
+<path d="M759 259l10 10m0 -10l-10 10" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<path d="M54 286H846" fill="none" stroke="#dfe7ee" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="54" y="316" font-size="19" fill="#162c45" text-anchor="start" font-weight="400" >The twin beats replaying old data</text>
+<g class="pop p12"><circle cx="560" cy="310" r="14" fill="#00796e"/>
+<path d="M554 310l4 5l8 -10" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g class="pop p14"><circle cx="764" cy="310" r="14" fill="#00796e"/>
+<path d="M758 310l4 5l8 -10" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<path d="M54 332H846" fill="none" stroke="#dfe7ee" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="54" y="362" font-size="19" fill="#162c45" text-anchor="start" font-weight="400" >Uncertain cooling does not break it</text>
+<g class="pop p16"><circle cx="560" cy="356" r="14" fill="#00796e"/>
+<path d="M554 356l4 5l8 -10" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g class="pop p18"><circle cx="764" cy="356" r="14" fill="#00796e"/>
+<path d="M758 356l4 5l8 -10" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<path d="M54 378H846" fill="none" stroke="#dfe7ee" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="54" y="408" font-size="19" fill="#162c45" text-anchor="start" font-weight="400" >Range for the core peak (°C)</text>
+<text x="560" y="408" font-size="19" fill="#162c45" text-anchor="middle" font-weight="700" >30.9 to 31.0</text>
+<text x="764" y="408" font-size="19" fill="#162c45" text-anchor="middle" font-weight="700" >31.6 to 31.8</text>
+<path d="M54 426H846" fill="none" stroke="#dfe7ee" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="54" y="482" font-size="21" fill="#162c45" text-anchor="start" font-weight="700" >Is the core below 40 °C?</text>
+<g class="pop p23">
+<rect x="466" y="452" width="188" height="48" rx="10" fill="#00796e" stroke="none" stroke-width="1.5" />
+<text x="560" y="483" font-size="21" fill="#ffffff" text-anchor="middle" font-weight="700" >Safe</text>
+</g>
+<g class="pop p23">
+<rect x="670" y="452" width="188" height="48" rx="10" fill="#bc480d" stroke="none" stroke-width="1.5" />
+<text x="764" y="483" font-size="21" fill="#ffffff" text-anchor="middle" font-weight="700" >No verdict</text>
+</g>
+</svg>

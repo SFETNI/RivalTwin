@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" width="900" height="700" role="img" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<style>
+.flow{stroke-dasharray:7 7;animation:flow 1s linear infinite}
+@keyframes flow{from{stroke-dashoffset:14}to{stroke-dashoffset:0}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><marker id="head" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4a6175"/></marker></defs>
+<title>What to do when there is no useful answer</title>
+<desc>Six possible outcomes, each with a suggested next step in the lab.</desc>
+<rect x="1" y="1" width="898" height="698" rx="16" fill="#f6f9fc" stroke="#c3d0dc"/>
+<text x="34" y="48" font-size="30" fill="#162c45" text-anchor="start" font-weight="700" >No clear answer? Pick the next test accordingly</text>
+<text x="34" y="88" font-size="19" fill="#4a6175" text-anchor="start" font-weight="400" >What the report says</text>
+<text x="490" y="88" font-size="19" fill="#4a6175" text-anchor="start" font-weight="400" >What you can do in the lab</text>
+<rect x="34" y="104" width="380" height="80" rx="12" fill="#fdeee5" stroke="#bc480d" stroke-width="1.5" />
+<text x="54" y="139" font-size="20" fill="#162c45" text-anchor="start" font-weight="700" >Too few rivals fit, or the</text>
+<text x="54" y="164" font-size="20" fill="#162c45" text-anchor="start" font-weight="700" >search limits set the range</text>
+<path d="M416 144H484" fill="none" stroke="#4a6175" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" class="flow" marker-end="url(#head)"/>
+<rect x="490" y="104" width="376" height="80" rx="12" fill="#e3f3f0" stroke="#00796e" stroke-width="1.5" />
+<text x="510" y="139" font-size="19" fill="#162c45" text-anchor="start" font-weight="400" >Search wider. Measure the heat</text>
+<text x="510" y="164" font-size="19" fill="#162c45" text-anchor="start" font-weight="400" >or the heat capacity separately.</text>
+<rect x="34" y="200" width="380" height="80" rx="12" fill="#fdeee5" stroke="#bc480d" stroke-width="1.5" />
+<text x="54" y="247" font-size="20" fill="#162c45" text-anchor="start" font-weight="700" >Surface error is too large</text>
+<path d="M416 240H484" fill="none" stroke="#4a6175" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" class="flow" marker-end="url(#head)"/>
+<rect x="490" y="200" width="376" height="80" rx="12" fill="#e3f3f0" stroke="#00796e" stroke-width="1.5" />
+<text x="510" y="235" font-size="19" fill="#162c45" text-anchor="start" font-weight="400" >Check the sensor, or add the</text>
+<text x="510" y="260" font-size="19" fill="#162c45" text-anchor="start" font-weight="400" >missing physics to the twin.</text>
+<rect x="34" y="296" width="380" height="80" rx="12" fill="#fdeee5" stroke="#bc480d" stroke-width="1.5" />
+<text x="54" y="343" font-size="20" fill="#162c45" text-anchor="start" font-weight="700" >The test repeats old data</text>
+<path d="M416 336H484" fill="none" stroke="#4a6175" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" class="flow" marker-end="url(#head)"/>
+<rect x="490" y="296" width="376" height="80" rx="12" fill="#e3f3f0" stroke="#00796e" stroke-width="1.5" />
+<text x="510" y="331" font-size="19" fill="#162c45" text-anchor="start" font-weight="400" >Run current steps that the twin</text>
+<text x="510" y="356" font-size="19" fill="#162c45" text-anchor="start" font-weight="400" >has never seen.</text>
+<rect x="34" y="392" width="380" height="80" rx="12" fill="#fdeee5" stroke="#bc480d" stroke-width="1.5" />
+<text x="54" y="439" font-size="20" fill="#162c45" text-anchor="start" font-weight="700" >Old data predict it as well</text>
+<path d="M416 432H484" fill="none" stroke="#4a6175" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" class="flow" marker-end="url(#head)"/>
+<rect x="490" y="392" width="376" height="80" rx="12" fill="#e3f3f0" stroke="#00796e" stroke-width="1.5" />
+<text x="510" y="427" font-size="19" fill="#162c45" text-anchor="start" font-weight="400" >Choose a test that behaves</text>
+<text x="510" y="452" font-size="19" fill="#162c45" text-anchor="start" font-weight="400" >differently from earlier ones.</text>
+<rect x="34" y="488" width="380" height="80" rx="12" fill="#fdeee5" stroke="#bc480d" stroke-width="1.5" />
+<text x="54" y="535" font-size="20" fill="#162c45" text-anchor="start" font-weight="700" >Cooling is too uncertain</text>
+<path d="M416 528H484" fill="none" stroke="#4a6175" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" class="flow" marker-end="url(#head)"/>
+<rect x="490" y="488" width="376" height="80" rx="12" fill="#e3f3f0" stroke="#00796e" stroke-width="1.5" />
+<text x="510" y="523" font-size="19" fill="#162c45" text-anchor="start" font-weight="400" >Record a longer start phase, or</text>
+<text x="510" y="548" font-size="19" fill="#162c45" text-anchor="start" font-weight="400" >measure the cooling directly.</text>
+<rect x="34" y="584" width="380" height="80" rx="12" fill="#fdeee5" stroke="#bc480d" stroke-width="1.5" />
+<text x="54" y="631" font-size="20" fill="#162c45" text-anchor="start" font-weight="700" >The range is too wide to use</text>
+<path d="M416 624H484" fill="none" stroke="#4a6175" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" class="flow" marker-end="url(#head)"/>
+<rect x="490" y="584" width="376" height="80" rx="12" fill="#e3f3f0" stroke="#00796e" stroke-width="1.5" />
+<text x="510" y="619" font-size="19" fill="#162c45" text-anchor="start" font-weight="400" >Put a core sensor in one</text>
+<text x="510" y="644" font-size="19" fill="#162c45" text-anchor="start" font-weight="400" >sample cell.</text>
+</svg>

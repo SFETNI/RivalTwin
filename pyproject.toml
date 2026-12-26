@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rivaltwin"
+version = "0.1.0"
+description = "Check what a digital twin claims about a hidden state: a Bayesian interval, shown with the tests it passed and failed"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Seifallah Elfetni"}]
+dependencies = []
+
+[project.scripts]
+rivaltwin = "rivaltwin.__main__:main"
+
+[tool.setuptools]
+packages = ["rivaltwin"]

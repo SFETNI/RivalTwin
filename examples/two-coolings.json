@@ -1,0 +1,126 @@
+{
+ "written": "Same cells, cases, seeds and grid as an earlier run of this study. Only the claim gate had changed.",
+ "question_1": "How different must two coolings be to narrow the predicted core range under realistic sensor error?",
+ "success_1": "The smallest ratio at which, in every invented cell, the core range is at most width_bar_c wide and at most half as wide as with two tests at the same cooling, at realistic_error_c",
+ "question_2": "When every refitted rival goes through the claim gate, does the range it releases hold the true core peak of a new test, also when the two-node model is wrong?",
+ "success_2": "No case where the gate allows a range that misses the true core peak of the new test by more than harmful_miss_c. Judged at gate limit 0.5. 0.3 is reported for comparison.",
+ "admissible": "Mean squared surface error over both tests at most the declared error squared. In part two: noise, plus a systematic error as large as the noise, plus rounding to 0.1 C.",
+ "error_meaning": "Error left after the temperature level is fitted, so a constant sensor offset is not included. 0.1 C is my judgement of realistic, not a sourced value.",
+ "cells": {
+  "middle": {
+   "surface_fraction": 0.3,
+   "internal_conductance": 0.5,
+   "cooling": 0.12
+  },
+  "steep": {
+   "surface_fraction": 0.15,
+   "internal_conductance": 0.3,
+   "cooling": 0.12
+  },
+  "shallow": {
+   "surface_fraction": 0.4,
+   "internal_conductance": 1.5,
+   "cooling": 0.12
+  }
+ },
+ "ratios": [
+  1,
+  1.25,
+  1.5,
+  2,
+  3,
+  5
+ ],
+ "sensor_errors_c": [
+  0.02,
+  0.05,
+  0.1,
+  0.2,
+  0.5
+ ],
+ "realistic_error_c": 0.1,
+ "width_bar_c": 10,
+ "levels_c": [
+  24.5,
+  25.0,
+  24.8
+ ],
+ "grid": {
+  "surface_fraction": [
+   0.05,
+   0.1,
+   0.15,
+   0.2,
+   0.25,
+   0.3,
+   0.35,
+   0.4,
+   0.5,
+   0.6,
+   0.7
+  ],
+  "internal_conductance": [
+   0.1,
+   0.12,
+   0.145,
+   0.17,
+   0.2,
+   0.25,
+   0.3,
+   0.35,
+   0.42,
+   0.5,
+   0.6,
+   0.72,
+   0.87,
+   1.05,
+   1.25,
+   1.5,
+   1.8,
+   2.2,
+   2.6,
+   3.2,
+   4.0,
+   5.0
+  ]
+ },
+ "noise_c": 0.1,
+ "case_ratio": 2,
+ "cases": {
+  "correct model": {},
+  "ten shells inside": {
+   "shells": 10
+  },
+  "cooling rises 20 % during each test": {
+   "cooling_drift": 0.2
+  },
+  "cooling falls 20 % during each test": {
+   "cooling_drift": -0.2
+  },
+  "cooling rises 50 % during each test": {
+   "cooling_drift": 0.5
+  },
+  "room warms 1 C during each test": {
+   "ambient_drift": 1.0
+  },
+  "resistance grows 15 % between tests": {
+   "resistance_growth": 0.15
+  },
+  "surface sensor reads 10 % low in later tests": {
+   "sensor_loss": 0.1
+  }
+ },
+ "seeds": [
+  1,
+  2,
+  3
+ ],
+ "gate_limits_c": [
+  0.5,
+  0.3
+ ],
+ "gate_test": "A third invented test on a new current pattern with a cooling between the two, calibrated on its first hour, which holds an 8 A discharge. All refitted rivals go through the gate, with fit_limit_c equal to the part two allowance.",
+ "harmful_miss_c": 1.0,
+ "success_3": "Still usable: the gate allows the correct model in all 9 cases at limit 0.5.",
+ "no_tuning": "If a criterion fails, the result is reported and the gate settings stay as they are."
+}

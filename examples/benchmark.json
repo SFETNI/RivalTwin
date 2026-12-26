@@ -1,0 +1,218 @@
+{
+ "purpose": "Scored test on new cells. Settings, methods and rules below were fixed before these cells were generated.",
+ "seed": "scored test 1",
+ "cases": 108,
+ "noise_c": [
+  0.02,
+  0.05,
+  0.1
+ ],
+ "ratios": [
+  1.5,
+  2,
+  3
+ ],
+ "cell": {
+  "cooling": [
+   0.08,
+   0.2
+  ],
+  "conductivity": [
+   0.4,
+   1.2
+  ],
+  "contact": [
+   2,
+   20
+  ],
+  "heat_capacity": [
+   2000000.0,
+   2600000.0
+  ],
+  "can_capacity": [
+   4,
+   8
+  ],
+  "resistance": [
+   0.025,
+   0.04
+  ],
+  "end_rise": [
+   0.8,
+   2.5
+  ],
+  "diffusion_share": [
+   0.1,
+   0.6
+  ],
+  "relaxation": [
+   100,
+   900
+  ],
+  "thermal_softening": [
+   0.004,
+   0.015
+  ],
+  "entropy": [
+   3e-05,
+   0.0002
+  ],
+  "end_loss": [
+   0.002,
+   0.03
+  ],
+  "convection": [
+   0,
+   0.2
+  ],
+  "room_wander": [
+   0.02,
+   0.2
+  ],
+  "sensor_lag": [
+   5,
+   30
+  ],
+  "sensor_loss": [
+   0,
+   0.06
+  ],
+  "sensor_drift": [
+   0,
+   0.03
+  ]
+ },
+ "grid": {
+  "surface_fraction": [
+   0.05,
+   0.1,
+   0.2,
+   0.3,
+   0.45,
+   0.65
+  ],
+  "internal_conductance": [
+   0.1,
+   0.145,
+   0.2,
+   0.25,
+   0.3,
+   0.35,
+   0.4,
+   0.5,
+   0.6,
+   0.72,
+   0.9,
+   1.2,
+   1.6,
+   2.0,
+   2.5,
+   4.0,
+   6.0
+  ]
+ },
+ "gate_limit_c": 0.5,
+ "primary": "0.25, known limit, centre",
+ "threshold_steps_c": [
+  0.5,
+  1.0,
+  1.5,
+  2.0,
+  2.5,
+  3.0,
+  3.5,
+  4.0,
+  4.5,
+  5.0,
+  5.5,
+  6.0,
+  6.5,
+  7.0,
+  7.5,
+  8.0,
+  8.5,
+  9.0,
+  9.5,
+  10.0,
+  10.5,
+  11.0,
+  11.5,
+  12.0,
+  12.5,
+  13.0,
+  13.5,
+  14.0,
+  14.5,
+  15.0,
+  15.5,
+  16.0,
+  16.5,
+  17.0,
+  17.5,
+  18.0,
+  18.5,
+  19.0,
+  19.5,
+  20.0
+ ],
+ "severity": [
+  0.1,
+  0.3,
+  1.0
+ ],
+ "gates": {
+  "0.25, average core": [
+   0.25,
+   false,
+   1
+  ],
+  "0.25, known limit, average core": [
+   0.25,
+   true,
+   1
+  ],
+  "0.25, centre": [
+   0.25,
+   false,
+   2
+  ],
+  "0.25, known limit, centre": [
+   0.25,
+   true,
+   2
+  ]
+ },
+ "known_conductance": [
+  0.4,
+  2.5
+ ],
+ "behind_gate": [
+  "bayes, correlated, known limit, centre"
+ ],
+ "known_conductance_note": "Average core to surface. A sheet value for radial conductivity of 0.4 to 1.2 W/m/K gives 0.7 to 2.1 W/K for a 70 mm cell (8 pi k L), less with contact resistance. The declared limit is wider.",
+ "written": "Fixed before the 108 scored cells were generated, after three practice rounds on other cells.",
+ "widen": {
+  "bayes, known limit, centre": 1.7,
+  "best model, centre": 1.8
+ },
+ "main_methods": {
+  "R": "rivaltwin, 0.25, known limit, centre",
+  "B": "bayes, correlated, known limit, centre"
+ },
+ "questions": [
+  "Does RivalTwin avoid false safe verdicts on cells it does not model correctly?",
+  "Does it add anything over a Bayesian interval that has the same model, data and physical limit?"
+ ],
+ "success_1": "RivalTwin is safe if at most 2 % of cases contain a false safe verdict (R).",
+ "success_2": "RivalTwin adds something over the Bayesian interval if R has no more cases with a false safe verdict than B and a correct_share at least as high as B. It also does if B has false safe verdicts in more than 5 % of cases and R meets success_1. In every other outcome the Bayesian interval is as good or better, and that is the reported result.",
+ "secondary": [
+  "The same comparison counting wrong verdicts of both kinds, false safe and false exceeds",
+  "Close fits without the gate against B",
+  "Whether B misses the true peak more often in cases the gate blocks than in cases it allows",
+  "Results by severity, noise and cooling ratio",
+  "The methods without the centre correction"
+ ],
+ "expectation_from_practice": "B decided 0.68 of thresholds with no false safe verdict, R 0.08 with none. A win for B is expected.",
+ "widen_note": "Factors are the smallest that left no case of the last practice round too low, rounded up.",
+ "no_changes": "No setting changes after this file is written. If the audit crashes, the fix is disclosed and the same cells are used."
+}

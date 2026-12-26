@@ -1,0 +1,123 @@
+{
+ "seed": "ideal physics 1",
+ "cases": 36,
+ "severity": [
+  0.0
+ ],
+ "noise_c": 0.1,
+ "cell": {
+  "cooling": [
+   0.08,
+   0.2
+  ],
+  "conductivity": [
+   0.3,
+   1.6
+  ],
+  "contact": [
+   2,
+   20
+  ],
+  "heat_capacity": [
+   2000000.0,
+   2600000.0
+  ],
+  "can_capacity": [
+   4,
+   8
+  ],
+  "resistance": [
+   0.025,
+   0.04
+  ],
+  "end_rise": [
+   0.8,
+   2.5
+  ],
+  "diffusion_share": [
+   0.1,
+   0.6
+  ],
+  "relaxation": [
+   100,
+   900
+  ],
+  "thermal_softening": [
+   0.004,
+   0.015
+  ],
+  "entropy": [
+   3e-05,
+   0.0002
+  ],
+  "end_loss": [
+   0.002,
+   0.03
+  ],
+  "convection": [
+   0,
+   0.2
+  ],
+  "room_wander": [
+   0.02,
+   0.2
+  ],
+  "sensor_lag": [
+   5,
+   30
+  ],
+  "sensor_loss": [
+   0,
+   0.06
+  ],
+  "sensor_drift": [
+   0,
+   0.03
+  ]
+ },
+ "cooling_ratio": [
+  0.6,
+  1.7
+ ],
+ "conductivity": [
+  0.25,
+  1.8
+ ],
+ "joint_rmse_limit_c": 0.5,
+ "width_share": 0.5,
+ "grid": {
+  "surface_fraction": [
+   0.05,
+   0.1,
+   0.2,
+   0.3,
+   0.45,
+   0.65
+  ],
+  "internal_conductance": [
+   0.33,
+   0.4054,
+   0.4979,
+   0.6116,
+   0.7513,
+   0.9228,
+   1.1336,
+   1.3924,
+   1.7104,
+   2.1009,
+   2.5807,
+   3.17
+  ]
+ },
+ "gate": {
+  "rmse_limit_c": 0.5,
+  "calibration_limit_c": 0.25,
+  "fit_limit_c": 0.25,
+  "min_new_share": 0.25,
+  "known_limits": "internal conductance, from a literature conductivity"
+ },
+ "setup": {
+  "error_memory_s": 3600
+ },
+ "written": "Upper limit on what this programme can show: layered cells without any extra physics. Same method as rehearsal-2."
+}
